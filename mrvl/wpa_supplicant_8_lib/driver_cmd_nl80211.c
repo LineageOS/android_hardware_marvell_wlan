@@ -11,6 +11,16 @@
  */
 
 #define LOG_NDEBUG 0
+#include "includes.h"
+#include <sys/types.h>
+#include <fcntl.h>
+#include <net/if.h>
+#include <netlink/genl/genl.h>
+#include <netlink/genl/family.h>
+#include <netlink/genl/ctrl.h>
+
+#include "common.h"
+#include "linux_ioctl.h"
 #include "driver_nl80211.h"
 #include "wpa_supplicant_i.h"
 #include "config.h"
