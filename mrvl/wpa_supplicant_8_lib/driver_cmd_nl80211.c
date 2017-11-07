@@ -118,7 +118,6 @@ static int wpa_driver_get_power_save(void *priv, int *state)
 	struct wpa_driver_nl80211_data *drv = bss->drv;
 	struct nl_msg *msg;
 	int ret = -1;
-	enum nl80211_ps_state ps_state;
 
 	msg = nlmsg_alloc();
 	if (!msg)
